@@ -441,6 +441,14 @@
         }
         .roles dd { color: var(--metal-light); font-weight: 600; }
         .mode-body p { margin-top: 14px; color: var(--muted); }
+        .mode-body a { color: var(--lamp); text-underline-offset: .2em; }
+        .mode-links { display: flex; flex-wrap: wrap; gap: 8px 20px; }
+        .mode-links a {
+            font: 700 .68rem/1.8 var(--display);
+            letter-spacing: .12em;
+            text-transform: uppercase;
+        }
+        .mode-links a::after { content: ' ↗'; }
 
         .insight {
             margin-top: 28px;
@@ -776,8 +784,9 @@
                             <dt>Voice</dt><dd>Ghostlight's personality model</dd>
                         </dl>
                         <div class="mode-body">
-                            <p>Gameplay comes from Apotheosis, an open-source AI built specifically to play Slay the Spire at a very high level. Ghostlight's personality model handles the dialogue, strategic commentary, reactions, and audience interaction.</p>
+                            <p>Gameplay comes from <a href="https://sts-apotheosis.github.io/" target="_blank" rel="noopener noreferrer">Apotheosis</a>, an open-source AI built specifically to play Slay the Spire at a very high level. Ghostlight's personality model handles the dialogue, strategic commentary, reactions, and audience interaction.</p>
                             <p>In this mode the personality model doesn't control the game. A shared performance controller lets the specialist and the language model work together.</p>
+                            <p class="mode-links"><a href="https://sts-apotheosis.github.io/" target="_blank" rel="noopener noreferrer">About Apotheosis</a><a href="https://github.com/StS-Apotheosis/Apotheosis" target="_blank" rel="noopener noreferrer">Source on GitHub</a></p>
                         </div>
                     </article>
                 </div>
