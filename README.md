@@ -8,6 +8,7 @@ Source for [modpackdad.gg](https://modpackdad.gg), a dependency-free static site
 - `/live/` — the ModPackDad YouTube livestream, status, and combined chat experience.
 - `/mpd-bot/` — the MPD Bot product and download landing page.
 - `/mpd-viewer/` — the MPD Viewer product and landing page.
+- `/ghostlight/` — Ghostlight, an experimental autonomous AI virtual streamer ([twitch.tv/ghost_light_zero](https://www.twitch.tv/ghost_light_zero)).
 - `/ai-editing/` — my AI editing agent package and skills, shared because people asked, with the downloadable Short Video Starter ZIP.
 - `/aim/` — daily aim routine and scenario score medians.
 - `/aim/voltaic/` — Voltaic Season 5.5 Novice rank, skill profile, and scenario thresholds. Refresh the public snapshot with `python3 scripts/refresh-voltaic.py`; the page labels when it was captured and links to EVXL for live results.
